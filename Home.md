@@ -7,7 +7,7 @@ Voici tous les projets actuellement documentés dans Github de l'Anumby:
 - [développements arduino (Chris)](https://github.com/anumby-source/developpements_arduino/wiki)
 - [développements raspberry (Chris)](https://github.com/anumby-source/developpements_raspberry)
 - [Jouets](https://github.com/anumby-source/jouets/wiki)
-- [tutoriels](https://github.com/anumby-source/tutoriels/wiki)
+- [tutoriels](https://github.com/anumby-source/tutoriels)
 - [raspberry pico](https://github.com/anumby-source/raspberry-pico)
 - [canopée](https://github.com/anumby-source/canopee)
 - [alarm xiaomi (xavier)](https://github.com/anumby-source/alarm-xiaomi-xavier)
