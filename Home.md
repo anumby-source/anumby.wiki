@@ -11,4 +11,4 @@ Voici tous les projets actuellement documentés dans Github de l'Anumby:
 - [raspberry pico](https://github.com/anumby-source/raspberry-pico)
 - [canopée](https://github.com/anumby-source/canopee)
 - [alarm xiaomi (xavier)](https://github.com/anumby-source/alarm-xiaomi-xavier)
-- [voitures 2 roues](https://github.com/anumby-source/voitures2roues-ajax)
+- [voitures 2 roues](https://github.com/anumby-source/voiture2roues-ajax)
